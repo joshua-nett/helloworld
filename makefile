@@ -1,0 +1,2 @@
+all:
+	tcc '/mnt/four_tb/programming/c_and_variants/c/helloworld/src/main.s' '/mnt/four_tb/programming/c_and_variants/c/helloworld/src/main.c' -std=c11 -Os -s -ffunction-sections -fdata-sections -fno-ident -flto -nostdlib -nostdinc -fno-stack-protector -ffreestanding -fno-builtin -fno-builtin-memset -Wall -Wextra -Wl,-z,norelro -o '/mnt/four_tb/programming/c_and_variants/c/helloworld/build'
